@@ -1,0 +1,47 @@
+
+(def power [a, b, n]
+    (comp b 0
+        ()
+        1
+        (comp (% b 2) 0
+            ()
+            (% (^ (power a (quot b 2) n) 2) n)
+            (% 
+                (*  a 
+                    (^ (power a (/ (- b 1) 2) n) 2)
+                )
+            )
+        )
+    )
+)
+
+(def inverseHelper [t, newT, r, newR]
+    (comp newR 0
+        ()
+        t
+        (inverseHelper 
+            newT 
+            (- t (* newT (/ r newR)))
+            newR
+            (- r (* newR (/ r newR)))
+        )
+    )
+)
+
+//returns inverse of a mod n, assuming phi(n) is known
+(def inverse [a,n]
+    (comp (inverseHelper 0 1 n a) 0
+        (+ (inverseHelper 0 1 n a) n)
+        (inverseHelper 0 1 n a)
+        (inverseHelper 0 1 n a)
+    )
+)
+
+takes an integer alongside public keys E and N and returns the encrypted integer
+(def encrypt [message, e, n] (power message e n) )
+
+(def decrypt [c,d,n]
+    (power c d n)
+)
+
+

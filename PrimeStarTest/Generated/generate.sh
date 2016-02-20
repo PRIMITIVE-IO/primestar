@@ -1,0 +1,1 @@
+java -jar antlr-4.5-complete.jar -visitor -package PrimeStar -Dlanguage=CSharp PrimeStar.g4
