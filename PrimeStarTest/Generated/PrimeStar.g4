@@ -36,7 +36,7 @@ type : 'int' ;
 
 privacyInd : 'public' | 'private' ;
 
-OP  :   '+' | '-' | '*' | '|' | '&' | '=' | '!' | '<' | '>' | '%' | '^' | 'comp' ;
+OP  :   '+' | '-' | '*' | '|' | '&' | '=' | '!' | '<' | '>' | '%' | '^' | 'if' | 'comp' ;
 ID  :   LETTER (LETTER | [0-9])* ;
 fragment
 LETTER : [a-zA-Z] ;
