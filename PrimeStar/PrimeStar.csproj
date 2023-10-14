@@ -1,86 +1,13 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
-  <PropertyGroup>
-    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
-    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{32C937F8-A1C1-451D-9E34-EAD57F9BB50D}</ProjectGuid>
-    <OutputType>Library</OutputType>
-    <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>PrimeStar</RootNamespace>
-    <AssemblyName>PrimeStar</AssemblyName>
-    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
-    <FileAlignment>512</FileAlignment>
-    <TargetFrameworkProfile>Unity Full v3.5</TargetFrameworkProfile>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
-    <DebugSymbols>false</DebugSymbols>
-    <DebugType>none</DebugType>
-    <Optimize>false</Optimize>
-    <OutputPath>X:\prime\Assets\Parser\DLL\</OutputPath>
-    <DefineConstants>DEBUG;TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
-    <DebugType>pdbonly</DebugType>
-    <Optimize>true</Optimize>
-    <OutputPath>bin\Release\</OutputPath>
-    <DefineConstants>TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
-  <ItemGroup>
-    <Reference Include="Antlr4.Runtime">
-      <HintPath>.\Antlr4.Runtime.dll</HintPath>
-    </Reference>
-    <Reference Include="System" />
-    <Reference Include="System.Core" />
-    <Reference Include="System.Xml.Linq" />
-    <Reference Include="System.Data.DataSetExtensions" />
-    <Reference Include="Microsoft.CSharp" />
-    <Reference Include="System.Data" />
-    <Reference Include="System.Xml" />
-  </ItemGroup>
-  <ItemGroup>
-    <Compile Include="..\PrimeStarTest\Generated\PrimeStarBaseListener.cs">
-      <Link>PrimeStarBaseListener.cs</Link>
-    </Compile>
-    <Compile Include="..\PrimeStarTest\Generated\PrimeStarBaseVisitor.cs">
-      <Link>PrimeStarBaseVisitor.cs</Link>
-    </Compile>
-    <Compile Include="..\PrimeStarTest\Generated\PrimeStarLexer.cs">
-      <Link>PrimeStarLexer.cs</Link>
-    </Compile>
-    <Compile Include="..\PrimeStarTest\Generated\PrimeStarListener.cs">
-      <Link>PrimeStarListener.cs</Link>
-    </Compile>
-    <Compile Include="..\PrimeStarTest\Generated\PrimeStarParser.cs">
-      <Link>PrimeStarParser.cs</Link>
-    </Compile>
-    <Compile Include="..\PrimeStarTest\Generated\PrimeStarVisitor.cs">
-      <Link>PrimeStarVisitor.cs</Link>
-    </Compile>
-    <Compile Include="Properties\AssemblyInfo.cs" />
-  </ItemGroup>
-  <ItemGroup>
-    <AntlrTokens Include="..\PrimeStarTest\Generated\PrimeStar.tokens">
-      <Link>PrimeStar.tokens</Link>
-      <Generator>MSBuild:Compile</Generator>
-      <CustomToolNamespace>PrimeStar</CustomToolNamespace>
-    </AntlrTokens>
-    <AntlrTokens Include="..\PrimeStarTest\Generated\PrimeStarLexer.tokens">
-      <Link>PrimeStarLexer.tokens</Link>
-      <Generator>MSBuild:Compile</Generator>
-      <CustomToolNamespace>PrimeStar</CustomToolNamespace>
-    </AntlrTokens>
-  </ItemGroup>
-  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
-       Other similar extension points exist, see Microsoft.Common.targets.
-  <Target Name="BeforeBuild">
-  </Target>
-  <Target Name="AfterBuild">
-  </Target>
-  -->
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net7.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Antlr4.Runtime.Standard" Version="4.13.1" />
+    </ItemGroup>
+
 </Project>
