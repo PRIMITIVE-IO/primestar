@@ -1,9 +1,0 @@
-C:\Users\Liam\Desktop\PrimeStarTest\bin\Debug\PrimeStarTest.exe.config
-C:\Users\Liam\Desktop\PrimeStarTest\obj\Debug\PrimeStarTest.csprojResolveAssemblyReference.cache
-C:\Users\Liam\Desktop\PrimeStarTest\bin\Debug\PrimeStarTest.exe
-C:\Users\Liam\Desktop\PrimeStarTest\bin\Debug\PrimeStarTest.pdb
-C:\Users\Liam\Desktop\PrimeStarTest\obj\Debug\PrimeStarTest.exe
-C:\Users\Liam\Desktop\PrimeStarTest\obj\Debug\PrimeStarTest.pdb
-C:\Users\Liam\Desktop\PrimeStar\PrimeStarTest\bin\Debug\PrimeStarTest.exe.config
-C:\Users\Liam\Desktop\PrimeStar\PrimeStarTest\obj\Debug\PrimeStarTest.exe
-C:\Users\Liam\Desktop\PrimeStar\PrimeStarTest\obj\Debug\PrimeStarTest.pdb

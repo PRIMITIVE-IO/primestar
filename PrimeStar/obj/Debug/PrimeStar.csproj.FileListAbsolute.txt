@@ -1,9 +1,0 @@
-C:\Users\Liam\Desktop\PrimeStar\PrimeStar\bin\Debug\PrimeStar.dll
-C:\Users\Liam\Desktop\PrimeStar\PrimeStar\bin\Debug\Antlr4.Runtime.dll
-C:\Users\Liam\Desktop\PrimeStar\PrimeStar\obj\Debug\PrimeStar.csprojResolveAssemblyReference.cache
-C:\Users\Liam\Desktop\PrimeStar\PrimeStar\obj\Debug\PrimeStar.dll
-X:\prime\Assets\Parser\DLL\PrimeStar.dll
-X:\PrimeClean\Assets\Parser\DLL\PrimeStar.dll
-X:\prime11-1\prime\Assets\Parser\DLL\PrimeStar.dll
-X:\PrimeStar\PrimeStar\obj\Debug\PrimeStar.csprojResolveAssemblyReference.cache
-X:\PrimeStar\PrimeStar\obj\Debug\PrimeStar.dll

@@ -396,4 +396,10 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
-.idea
+.idea/
+
+# OS & Secrets
+.DS_Store
+Thumbs.db
+.env
+*secret*
